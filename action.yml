@@ -1,0 +1,22 @@
+name: 'Job Timer'
+description: 'Measures how long the rest of the job takes and writes it to the job summary'
+author: 'your-github-login'
+branding:
+  icon: 'clock'
+  color: 'blue'
+inputs:
+  label:
+    description: 'Label shown in the job summary'
+    required: false
+    default: 'Job'
+  fail:
+    description: 'Set to "true" to make the main step fail (for testing)'
+    required: false
+    default: 'false'
+outputs:
+  started-at:
+    description: 'ISO timestamp when the timer started'
+runs:
+  using: 'node24'
+  main: 'dist/main.js'
+  post: 'dist/post.js'

@@ -1,0 +1,46 @@
+import { g as getInput, s as saveState, a as setOutput, i as info, b as setFailed } from './core-DiKhctDd.js';
+import 'os';
+import 'crypto';
+import 'fs';
+import 'path';
+import 'http';
+import 'https';
+import 'net';
+import 'tls';
+import 'events';
+import 'assert';
+import 'util';
+import 'node:assert';
+import 'node:net';
+import 'node:http';
+import 'node:stream';
+import 'node:buffer';
+import 'node:util';
+import 'node:querystring';
+import 'node:events';
+import 'node:diagnostics_channel';
+import 'node:tls';
+import 'node:zlib';
+import 'node:perf_hooks';
+import 'node:util/types';
+import 'node:worker_threads';
+import 'node:url';
+import 'node:async_hooks';
+import 'node:console';
+import 'node:dns';
+import 'string_decoder';
+import 'child_process';
+import 'timers';
+
+const label = getInput('label');
+const startedAt = new Date();
+
+// Each phase (main, post) is a separate process: pass data through state.
+saveState('start', String(startedAt.getTime()));
+saveState('label', label);
+setOutput('started-at', startedAt.toISOString());
+info(`Timer "${label}" started at ${startedAt.toISOString()}`);
+
+if (getInput('fail') === 'true') {
+  setFailed('Failing on purpose (input fail=true)');
+}
