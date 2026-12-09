@@ -18,6 +18,8 @@ outputs:
     description: 'ISO timestamp when the timer started'
 runs:
   using: 'node24'
+  pre: 'dist/pre.js'
+  pre-if: runner.os == 'Linux'
   main: 'dist/main.js'
   post: 'dist/post.js'
   post-if: success()
