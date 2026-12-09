@@ -9,7 +9,7 @@ if (!start) {
   const seconds = ((Date.now() - start) / 1000).toFixed(1)
   core.info(`Timer "${label}": ${seconds} s`)
   await core.summary
-    .addHeading('Job timer', 2)
+    .addHeading('Job timer v1.1', 2)
     .addTable([
       [{ data: 'Label', header: true }, { data: 'Duration (s)', header: true }],
       [label, seconds]

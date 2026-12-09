@@ -41,7 +41,7 @@ if (!start) {
   const seconds = ((Date.now() - start) / 1000).toFixed(1);
   info(`Timer "${label}": ${seconds} s`);
   await summary
-    .addHeading('Job timer', 2)
+    .addHeading('Job timer v1.1', 2)
     .addTable([
       [{ data: 'Label', header: true }, { data: 'Duration (s)', header: true }],
       [label, seconds]
