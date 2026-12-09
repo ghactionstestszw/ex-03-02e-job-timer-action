@@ -17,11 +17,9 @@ jobs:
   timer:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-
       - name: Start timer
         id: timer
-        uses: ./
+        uses: ghactionstestszw/ex-03-02e-job-timer-action@v1
         with:
           label: 'Demo job'
           fail: ${{ inputs.fail || 'false' }}
